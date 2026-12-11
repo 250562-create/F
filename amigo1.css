@@ -335,3 +335,20 @@ h2::before {
     print-color-adjust: exact;
   }
 }
+/* Mejoras visuales del encabezado */
+.monograma {
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.monograma:hover {
+    transform: scale(1.08);
+}
+
+.cv-header {
+    position: relative;
+}
+
+.especialidad {
+    letter-spacing: 0.3px;
+}
