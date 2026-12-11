@@ -371,3 +371,38 @@ h2::before {
     border-color: var(--primario);
     color: var(--primario);
 }
+
+/* Ajustes adicionales para dispositivos moviles */
+@media (max-width: 480px) {
+    body {
+        padding: 1rem 0.5rem;
+    }
+
+    .hoja-cv {
+        padding: 1.25rem 1rem;
+        border-radius: 10px;
+    }
+
+    .cv-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .nav-acciones {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-derecha {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .btn-nav {
+        text-align: center;
+    }
+
+    .puesto-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
