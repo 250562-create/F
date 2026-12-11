@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum Vitae | Nombre Amigo 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="amigo1.css">
+</head>
+<body>
+
+  <!-- Barra de navegación superior -->
+  <nav class="nav-acciones">
+    <a href="inicio.html" class="btn-nav btn-volver">← Volver al equipo</a>
+    <div class="nav-derecha">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-nav btn-outline">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-nav btn-outline">LinkedIn</a>
+      <button onclick="window.print()" class="btn-nav btn-pdf">🖨️ Guardar PDF</button>
+    </div>
+  </nav>
+
+  <main class="hoja-cv">
+    <!-- ENCABEZADO SUPERIOR -->
+    <header class="cv-header">
+      <div class="header-identidad">
+        <div class="monograma">A1</div>
+        <div>
+          <h1>Nombre Completo Amigo 1</h1>
+          <p class="especialidad">Desarrollador Frontend & Diseño UI/UX</p>
+          <p class="ubicacion">📍 Puebla, México • <a href="mailto:correo.amigo1@ejemplo.com">correo.amigo1@ejemplo.com</a> • +52 000 000 0000</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- RESUMEN PROFESIONAL -->
+    <section class="bloque">
+      <h2>Perfil Profesional</h2>
+      <p class="texto-perfil">
+        Desarrollador enfocado en crear interfaces web rápidas, accesibles y centradas en el usuario. Experiencia transformando ideas en aplicaciones funcionales mediante código limpio y buenas prácticas de diseño responsivo.
+      </p>
+    </section>
+
+    <!-- CUADRÍCULA DE DOS COLUMNAS PARA EXPERIENCIA Y HABILIDADES -->
+    <div class="cuerpo-grid">
+      
+      <!-- COLUMNA PRINCIPAL (IZQUIERDA) -->
+      <div class="col-principal">
+        <section class="bloque">
+          <h2>Experiencia Profesional</h2>
+
+          <article class="puesto-item">
+            <div class="puesto-top">
+              <h3>Desarrollador Web Junior</h3>
+              <span class="badge-fecha">Ene 2025 — Actualidad</span>
+            </div>
+            <p class="empresa-nombre">Empresa o Proyecto • Ciudad</p>
+            <ul class="lista-puntos">
+              <li>Maquetación e implementación de componentes web responsivos con HTML5, CSS3 y JavaScript.</li>
+              <li>Optimización de tiempos de carga y mejora en la experiencia visual en dispositivos móviles.</li>
+            </ul>
+          </article>
+
+          <article class="puesto-item">
+            <div class="puesto-top">
+              <h3>Practicante de Desarrollo de Software</h3>
+              <span class="badge-fecha">May 2024 — Dic 2024</span>
+            </div>
+            <p class="empresa-nombre">Estudio Digital • Remoto</p>
+            <ul class="lista-puntos">
+              <li>Colaboración en pruebas de usabilidad, corrección de errores y control de versiones con Git.</li>
+              <li>Apoyo en el diseño de prototipos interactivos para clientes locales.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="bloque">
+          <h2>Educación</h2>
+          <article class="puesto-item">
+            <div class="puesto-top">
+              <h3>Ingeniería en Desarrollo y Gestión de Software</h3>
+              <span class="badge-fecha">2025 — 2029</span>
+            </div>
+            <p class="empresa-nombre">Universidad Tecnológica de Xicotepec de Juárez</p>
+          </article>
+        </section>
+      </div>
+
+      <!-- COLUMNA LATERAL (DERECHA) -->
+      <aside class="col-lateral">
+        <section class="tarjeta-lateral">
+          <h2>Habilidades Técnicas</h2>
+          <div class="lista-chips">
+            <span class="chip">HTML5 / CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Diseño Responsivo</span>
+            <span class="chip">Git y GitHub</span>
+            <span class="chip">Figma / UI</span>
+            <span class="chip">Bases de Datos</span>
+          </div>
+        </section>
+
+        <section class="tarjeta-lateral">
+          <h2>Competencias</h2>
+          <ul class="lista-simple">
+            <li>Resolución creativa de problemas</li>
+            <li>Comunicación asertiva</li>
+            <li>Trabajo en equipo ágil</li>
+            <li>Atención al detalle</li>
+          </ul>
+        </section>
+
+        <section class="tarjeta-lateral">
+          <h2>Idiomas</h2>
+          <div class="idioma-fila">
+            <strong>Español</strong>
+            <span>Nativo</span>
+          </div>
+          <div class="idioma-fila">
+            <strong>Inglés</strong>
+            <span>Intermedio (B1)</span>
+          </div>
+        </section>
+      </aside>
+
+    </div>
+  </main>
+
+</body>
+</html>
